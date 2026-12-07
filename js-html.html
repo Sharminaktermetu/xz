@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Js Html</title>
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <style>
+     #unique {
+      color: red;
+      font-weight: bold;
+      font-size: 25px;
+     }
+
+     .common {
+      color: blue;
+      font-weight: bold;
+      font-size: 22px;
+     }
+    </style>
+  </head>
+  <body>
+
+
+   <h1 style="background-color: red; color: white; padding: 20px;text-align: center;">Welcome back to HTML</h1>
+
+   <ul>
+    <li>HTML stands for Hyper Text Markup Language</li>
+    <li>CSS stands for Cascading Style Sheets</li>
+    <li>JS stands for JavaScript</li>
+    <li id="unique">String is a data type in JavaScript</li>
+    <li class="common">Number is a data type in JavaScript</li>
+    <li class="common">Boolean is a data type in JavaScript</li>
+    <li>Array is a data type in JavaScript</li>
+    <li class="common">Object is a data type in JavaScript</li>
+    <li class="common">Function is a data type in JavaScript</li>
+    <li class="common">Loop is a control structure in JavaScript</li>
+    <li class="common">DOM is  Document Object Model</li>
+
+
+   </ul>
+
+
+
+   <script>
+    
+   console.log("Hello World");
+  const listItems = document.getElementsByTagName("li");
+    
+
+    // for (let list of listItems) {
+      
+    //   let innerText = list.innerText;
+    //   innerText = innerText.toLowerCase();
+    //   innerText = innerText.replace("javascript", "JS");
+    //   list.innerText = innerText;
+    //   console.log(list.innerText);
+    // }
+
+    const uniqueItem = document.getElementById("unique");
+   const uniqueItemColor = uniqueItem.style.color = "black";
+   const commonItem = document.getElementsByClassName("common")[4];
+   commonItem.style.color = "red";
+   console.log(commonItem);
+
+
+   </script>
+  </body>
+</html>
