@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MiniShop | Products</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-base-200">
+
+  <!-- Navbar -->
+  <div class="navbar bg-white px-5 md:px-12 shadow-sm">
+
+    <div class="flex-1">
+      <a href="index.html" class="text-2xl font-bold text-emerald-600">
+        MiniShop.
+      </a>
+    </div>
+
+    <div class="flex gap-4 items-center">
+      <a href="index.html">Home</a>
+      <a href="product.html" class="font-bold text-emerald-600">
+        Products
+      </a>
+
+      <a href="cart.html" class="btn btn-success text-white btn-sm">
+        Cart
+        <span id="cart-count" class="badge badge-neutral">0</span>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Page Heading -->
+  <section class="max-w-6xl mx-auto px-5 pt-12">
+
+    <p class="text-emerald-600 font-semibold">
+      OUR COLLECTION
+    </p>
+
+    <h1 class="text-4xl font-bold mt-2">
+      All Products
+    </h1>
+
+    <p class="text-gray-500 mt-3">
+      Explore our latest products and find your favorites.
+    </p>
+
+  </section>
+
+  <!-- Product List -->
+  <section class="max-w-6xl mx-auto px-5 py-10">
+
+    <div id="product-list"
+         class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <!-- JavaScript will display products here -->
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-white p-8">
+    <h2 class="text-2xl font-bold text-emerald-600">MiniShop.</h2>
+    <p>© 2026 MiniShop. All rights reserved.</p>
+  </footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

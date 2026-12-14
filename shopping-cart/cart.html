@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shopping Cart - MiniShop</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-base-200">
+
+  <div class="navbar bg-white shadow-sm px-6">
+    <div class="flex-1">
+      <a href="index.html" class="text-2xl font-bold text-emerald-600">
+        MiniShop.
+      </a>
+    </div>
+
+    <a href="products.html" class="btn btn-outline btn-success">
+      Continue Shopping
+    </a>
+  </div>
+
+  <main class="max-w-6xl mx-auto p-6">
+
+    <h1 class="text-3xl font-bold mb-8">Shopping Cart</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Cart Items -->
+      <div id="cart-items" class="md:col-span-2 space-y-4">
+      </div>
+
+      <!-- Cart Summary -->
+      <div class="card bg-white shadow-sm h-fit">
+
+        <div class="card-body">
+
+          <h2 class="text-xl font-bold">Order Summary</h2>
+
+          <div class="flex justify-between mt-4">
+            <span>Subtotal</span>
+            <span id="subtotal">৳0</span>
+          </div>
+
+          <div class="flex justify-between mt-3">
+            <span>Shipping</span>
+            <span id="shipping">৳80</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="flex justify-between font-bold text-lg">
+            <span>Total</span>
+            <span id="total" class="text-emerald-600">৳0</span>
+          </div>
+
+          <a href="checkout.html" class="btn btn-success text-white mt-5">
+            Proceed to Checkout
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

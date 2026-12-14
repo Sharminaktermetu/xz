@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MiniShop | Checkout</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-base-200">
+
+  <!-- Navbar -->
+  <div class="navbar bg-white px-5 md:px-12 shadow-sm">
+
+    <div class="flex-1">
+      <a href="index.html" class="text-2xl font-bold text-emerald-600">
+        MiniShop.
+      </a>
+    </div>
+
+    <a href="cart.html" class="btn btn-outline btn-success btn-sm">
+      Back to Cart
+    </a>
+
+  </div>
+
+  <main class="max-w-6xl mx-auto px-5 py-12">
+
+    <h1 class="text-3xl font-bold mb-2">
+      Checkout
+    </h1>
+
+    <p class="text-gray-500 mb-8">
+      Complete your information to place your order.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Customer Information -->
+      <div class="md:col-span-2">
+
+        <form id="checkout-form"
+              class="card bg-white shadow-sm">
+
+          <div class="card-body">
+
+            <h2 class="text-xl font-bold mb-3">
+              Customer Information
+            </h2>
+
+            <!-- Name -->
+            <label class="label font-semibold">
+              Full Name
+            </label>
+
+            <input
+              type="text"
+              id="customer-name"
+              placeholder="Enter your full name"
+              class="input input-bordered w-full"
+              required
+            >
+
+            <!-- Phone -->
+            <label class="label font-semibold mt-3">
+              Phone Number
+            </label>
+
+            <input
+              type="tel"
+              id="customer-phone"
+              placeholder="01XXXXXXXXX"
+              pattern="01[3-9][0-9]{8}"
+              class="input input-bordered w-full"
+              required
+            >
+
+            <!-- Address -->
+            <label class="label font-semibold mt-3">
+              Delivery Address
+            </label>
+
+            <textarea
+              id="customer-address"
+              placeholder="Enter your complete address"
+              class="textarea textarea-bordered w-full"
+              required
+            ></textarea>
+
+            <!-- Payment -->
+            <label class="label font-semibold mt-3">
+              Payment Method
+            </label>
+
+            <select
+              id="payment-method"
+              class="select select-bordered w-full">
+
+              <option value="Cash on Delivery">
+                Cash on Delivery
+              </option>
+
+              <option value="bKash">
+                bKash
+              </option>
+
+            </select>
+
+            <button
+              type="submit"
+              class="btn btn-success text-white w-full mt-6">
+              Place Order
+            </button>
+
+          </div>
+
+        </form>
+
+        <!-- Order Message -->
+        <div id="order-message" class="mt-5"></div>
+
+      </div>
+
+      <!-- Order Summary -->
+      <div class="card bg-white shadow-sm h-fit">
+
+        <div class="card-body">
+
+          <h2 class="text-xl font-bold">
+            Your Order
+          </h2>
+
+          <div id="checkout-items" class="space-y-3 mt-4">
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="flex justify-between">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">৳0</span>
+          </div>
+
+          <div class="flex justify-between mt-3">
+            <span>Shipping</span>
+            <span id="checkout-shipping">৳0</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="flex justify-between font-bold text-lg">
+            <span>Total</span>
+            <span id="checkout-total" class="text-emerald-600">
+              ৳0
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
